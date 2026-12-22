@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-50: #E9F5F5;
+  --color-brand-100: #CFEAEA;
+  --color-brand-200: #A5D5D6;
+  --color-brand-500: #118A8E;
+  --color-brand-600: #0D7377;
+  --color-brand-700: #095659;
+  --color-ink-900: #0F1F26;
+  --color-ink-700: #334C56;
+  --color-ink-500: #5D747E;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Architectural cool-porcelain grid wash for EzyPrint hero */
+.hero-wash {
+  background-color: #F6F8F9;
+  background-image:
+    radial-gradient(880px 440px at 88% -6%, rgba(13, 115, 119, 0.09), transparent 62%),
+    radial-gradient(640px 340px at 6% 18%, rgba(15, 31, 38, 0.045), transparent 60%),
+    linear-gradient(rgba(15, 31, 38, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 31, 38, 0.03) 1px, transparent 1px);
+  background-size: auto, auto, 44px 44px, 44px 44px;
+}
+
+/* Crisp custom range slider */
+input[type="range"].brand-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #D3DFE3;
+  outline: none;
+}
+input[type="range"].brand-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #0D7377;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(13, 115, 119, 0.35);
+  cursor: pointer;
+}
+input[type="range"].brand-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #0D7377;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(13, 115, 119, 0.35);
+  cursor: pointer;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+  .print-only-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

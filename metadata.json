@@ -1,0 +1,6 @@
+{
+  "name": "QR se PRINT",
+  "description": "Automated QR code self-service cloud printing platform for cyber cafes and print shops with multi-gateway payments (UPI, Razorpay, Cashfree, PayPal), live print queue, passport photo studio, resume maker, and ID card xerox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
